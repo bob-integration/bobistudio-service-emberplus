@@ -1,7 +1,10 @@
 {
-  "version": "0.4.2",
+  "version": "0.4.3",
   "published_at": "2026-11-01",
   "changes": {
+    "Emplacements déplacés dans le cœur (0.4.3)": [
+      "La table des emplacements quitte l'onglet Ember+ pour un onglet du cœur, Réglages → Protocoles & Pupitres → Emplacements, qui existe aussi sans Ember+. L'onglet Ember+ garde une note et un bouton qui ouvre ce nouvel onglet. Exige donc le cœur 1.1.1, le premier qui le porte (`requires.core_min`)."
+    ],
     "Version minimale du cœur déclarée (0.4.2)": [
       "Le manifeste déclare `requires.core_min` = 0.9.2 : l'orchestrateur refuse de l'installer sur un cœur plus ancien et le dit. Valeur = le cœur avec lequel le code actuel a été fait ; le service tourne DANS l'orchestrateur et importe `app.*`."
     ],
